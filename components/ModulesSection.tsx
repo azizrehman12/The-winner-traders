@@ -46,7 +46,7 @@ export const ModulesSection = () => (
   <section className="py-32 px-6 bg-slate-50 dark:bg-[#0a0a0a] transition-colors duration-500 relative overflow-hidden">
     <div className="max-w-7xl mx-auto text-center">
       <div className="mb-20 reveal">
-         <h2 className="text-slate-900 dark:text-white text-4xl md:text-6xl font-black uppercase tracking-tight mb-4">The Winning Formula</h2>
+         <h2 className="text-slate-900 dark:text-white text-4xl md:text-6xl font-black uppercase tracking-tight mb-4">THE WINNER TRADERS FORMULA</h2>
          <p className="text-slate-500 dark:text-gray-400 max-w-2xl mx-auto font-light">The institutional framework for professional market participation.</p>
       </div>
 

@@ -49,9 +49,11 @@ export const WelcomeOverlay = ({ isOpen, onClose }: { isOpen: boolean, onClose: 
 
         <div className="mb-10 text-center">
           <div className="w-24 h-24 mx-auto mb-8 animate-bounce-slow" aria-hidden="true">
-            <svg viewBox="0 0 100 100" className="w-full h-full text-gold" fill="currentColor">
-              <path d="M10,50 L40,10 L60,40 L90,20 L70,80 L40,60 L10,50 Z" />
-            </svg>
+            <img
+              src="/haibat.png"
+              alt="Haibat logo"
+              className="w-full h-full object-contain drop-shadow-[0_0_12px_rgba(212,175,55,0.45)]"
+            />
           </div>
           <h2 id="welcome-title" className="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter mb-4">
             Welcome to <span className="text-gold">The Winner Traders Cycle</span>
@@ -101,7 +103,7 @@ export const WelcomeOverlay = ({ isOpen, onClose }: { isOpen: boolean, onClose: 
 export const Footer = () => (
   <footer className="py-24 bg-slate-50 dark:bg-black border-t border-black/5 dark:border-white/5 text-center reveal">
     <div className="max-w-4xl mx-auto px-6">
-      <h2 className="text-3xl font-black mb-8 uppercase tracking-widest text-[#d4af37]">Winner Traders Cycle</h2>
+      <h2 className="text-3xl font-black mb-8 uppercase tracking-widest text-[#d4af37]">THE WINNER TRADERS CYCLE</h2>
       <p className="text-slate-500 dark:text-gray-400 mb-12 max-w-2xl mx-auto font-light italic">
         "We work as a team. We help each other in every area of life. We are here as a family, not just a course."
       </p>

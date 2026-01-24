@@ -17,14 +17,16 @@ export interface RoadmapStep {
 
 export interface Review {
   name: string;
-  comment: string;
-  photo: string;
+  position: string;
+  image: string;
+  rating: number;
 }
 
 export interface SuccessClip {
+  videoThumb: string;
+  videoUrl?: string;
   name: string;
   result: string;
-  videoThumb: string;
 }
 
 export interface SocialLink {

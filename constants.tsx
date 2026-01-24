@@ -1,6 +1,7 @@
 import { RoadmapStep, Testimonial, Review, SuccessClip, SocialLink } from './types';
 import React from 'react';
 
+
 export const COLORS = {
   gold: '#d4af37',
   goldLight: '#f3cf7a',
@@ -57,21 +58,33 @@ export const CORE_MODULES = [
 ];
 
 export const SUCCESS_CLIPS: SuccessClip[] = [
-  { name: 'James R.', result: 'Funded $100k', videoThumb: 'https://picsum.photos/seed/clip1/400/225' },
-  { name: 'Sarah L.', result: 'Quit 9-5', videoThumb: 'https://picsum.photos/seed/clip2/400/225' },
-  { name: 'Michael K.', result: 'Consistent 5%', videoThumb: 'https://picsum.photos/seed/clip3/400/225' },
-  { name: 'Elena V.', result: 'Mastered Psychology', videoThumb: 'https://picsum.photos/seed/clip4/400/225' },
+  { videoThumb: '/clip1.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'James R.', result: 'Funded $100K' },
+  { videoThumb: '/clip2.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Sarah L.', result: 'Quit 9-5' },
+  { videoThumb: '/clip3.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Michael K.', result: 'Consistent 5%' },
+  { videoThumb: '/clip4.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Elena V.', result: 'Mastered Psychology' },
+  { videoThumb: '/clip5.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'John D.', result: 'Trading Full Time' },
+  { videoThumb: '/clip6.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Lisa M.', result: 'Scaled Account' },
+  { videoThumb: '/clip7.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'David P.', result: 'Risk Management' },
+  { videoThumb: '/clip8.png', videoUrl: 'https://www.youtube.com/watch?v=VIDEO_ID_8', name: 'Emma S.', result: 'Consistent Wins' },
+  { videoThumb: '/clip9.png', videoUrl: 'https://www.youtube.com/watch?v=VIDEO_ID_9', name: 'Alex T.', result: 'Funded Account' },
+  { videoThumb: '/clip10.png', videoUrl: 'https://www.youtube.com/watch?v=VIDEO_ID_10', name: 'Rachel G.', result: 'Trading Edge' },
 ];
 
 export const REVIEWS: Review[] = [
-  { name: 'David M.', comment: 'The community support is unlike anything I have ever seen. We are truly a family.', photo: 'https://i.pravatar.cc/100?u=david' },
-  { name: 'Linda P.', comment: 'Decoded the market structure in weeks. Samudeen is a genius mentor.', photo: 'https://i.pravatar.cc/100?u=linda' },
-  { name: 'Tom H.', comment: 'Traveling to Europe with the crew was the highlight of my year. Scaling and living life.', photo: 'https://i.pravatar.cc/100?u=tom' },
-  { name: 'Sarah W.', comment: 'Finally found a mechanical system that actually works in live markets.', photo: 'https://i.pravatar.cc/100?u=sarah' },
-  { name: 'Marcus K.', comment: 'The Europe meetup changed my perspective. Scaling is a team sport.', photo: 'https://i.pravatar.cc/100?u=marcus' },
-  { name: 'Sofia L.', comment: 'Samudeen does not just teach charts; he teaches freedom and character.', photo: 'https://i.pravatar.cc/100?u=sofia' },
-  { name: 'Ryan T.', comment: 'Already passed my first 50k challenge. The process is flawless.', photo: 'https://i.pravatar.cc/100?u=ryan' },
+  { image: '/R1.png',  name: 'Alamin Husain',  position: 'Member', rating: 5 },
+  { image: '/R2.png',  name: 'Abel Micheal',  position: 'Member', rating: 5 },
+  { image: '/R3.png',  name: 'Hitesh Babu',  position: 'Member', rating: 5 },
+  { image: '/R4.png',  name: 'Abel Micheal',  position: 'Member', rating: 5 },
+  { image: '/R5.png',  name: 'Mustapha Muhammad Nasiru',  position: 'Member', rating: 5 },
+  { image: '/R6.png',  name: 'Ahmad Muhammad Kabir',  position: 'Member', rating: 5 },
+  { image: '/R7.png',  name: 'Hafiza Azizi',  position: 'Member', rating: 5 },
+  { image: '/R8.png',  name: 'Ahmad Muhammad kabir',  position: 'Member', rating: 5 },
+  { image: '/R9.png',  name: 'Kelvin Sauly',  position: 'Member', rating: 5 },
+  { image: '/R10.png', name: 'Tanguy Niteka', position: 'Member', rating: 5 },
+  { image: '/R11.png', name: 'Abel Micheal', position: 'Member', rating: 5 },
+  { image: '/R12.png', name: 'Ahmad Muhammad Kabir', position: 'Member', rating: 5 },
 ];
+
 
 export const ROADMAP_STEPS: RoadmapStep[] = [
   {
@@ -135,36 +148,5 @@ export const ROADMAP_STEPS: RoadmapStep[] = [
 ];
 
 export const TESTIMONIALS: Testimonial[] = [
-  {
-    id: '1',
-    name: 'James R.',
-    before: 'Struggling with random entries.',
-    after: 'Funded $100k Account.',
-    timeframe: '3 Months',
-    avatar: 'https://picsum.photos/seed/trader1/200/200',
-  },
-  {
-    id: '2',
-    name: 'Sarah L.',
-    before: 'Inconsistent profits, blown accounts.',
-    after: 'Consistently hitting 5% monthly.',
-    timeframe: '4 Months',
-    avatar: 'https://picsum.photos/seed/trader2/200/200',
-  },
-  {
-    id: '3',
-    name: 'Michael K.',
-    before: 'No structured plan or edge.',
-    after: 'Quit 9-5 with $200k funding.',
-    timeframe: '6 Months',
-    avatar: 'https://picsum.photos/seed/trader3/200/200',
-  },
-  {
-    id: '4',
-    name: 'Elena V.',
-    before: 'Overtrading and emotional chaos.',
-    after: 'Mechanical execution with peace.',
-    timeframe: '2 Months',
-    avatar: 'https://picsum.photos/seed/trader4/200/200',
-  },
+  
 ];

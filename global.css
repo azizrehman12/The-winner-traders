@@ -1,0 +1,13 @@
+@keyframes marquee-ltr {
+  0%   { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee-ltr {
+  animation: marquee-ltr 30s linear infinite;
+  display: flex;
+}
+
+.animate-marquee-ltr:hover {
+  animation-play-state: paused;
+}

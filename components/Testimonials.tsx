@@ -1,28 +1,73 @@
 import React, { forwardRef } from 'react';
 import { SUCCESS_CLIPS } from '../constants.tsx';
 
-export const Testimonials = forwardRef<HTMLDivElement>((props, ref) => (
-  <section ref={ref} className="py-24 px-6 bg-slate-100 dark:bg-[#0a0a0a] transition-colors duration-500">
-    <div className="max-w-7xl mx-auto">
-      <h2 className="text-slate-900 dark:text-white text-4xl font-black mb-16 text-center uppercase tracking-tighter reveal">Transition Success Clips</h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {SUCCESS_CLIPS.map((clip, i) => (
-          <div key={i} className="group relative rounded-2xl overflow-hidden border border-black/5 dark:border-white/5 reveal" style={{ transitionDelay: `${i * 0.1}s` }}>
-            <img src={clip.videoThumb} className="w-full aspect-video object-cover grayscale opacity-60 group-hover:opacity-100 transition-all" alt={clip.name} />
-            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-               <div className="w-12 h-12 rounded-full bg-[#d4af37] flex items-center justify-center text-black">
-                 <svg className="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-               </div>
-            </div>
-            <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black to-transparent">
-               <p className="text-white font-bold">{clip.name}</p>
-               <p className="text-[#d4af37] text-xs font-bold uppercase">{clip.result}</p>
-            </div>
+const getYouTubeThumbnail = (url: string) => {
+  // Support for youtube.com/watch?v=, youtu.be/, and youtube.com/shorts/
+  const videoId = url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([^&\s?]+)/)?.[1];
+  if (videoId) {
+    // Try maxresdefault first, then hqdefault as fallback
+    return `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+  }
+  return null;
+};
+
+export const Testimonials = forwardRef<HTMLDivElement>((props, ref) => {
+  // Ensure exactly 10 items; repeat if fewer
+  const clips10 = Array.from({ length: 10 }, (_, i) => SUCCESS_CLIPS[i % SUCCESS_CLIPS.length]);
+  // Duplicate for seamless marquee
+  const marqueeClips = [...clips10, ...clips10];
+
+  return (
+    <section ref={ref} className="py-24 px-6 bg-slate-100 dark:bg-[#0a0a0a] transition-colors duration-500">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-slate-900 dark:text-white text-4xl font-black mb-10 text-center uppercase tracking-tighter">Transition Success Clips</h2>
+
+        <div className="overflow-hidden">
+          <div className="flex gap-6 whitespace-nowrap animate-marquee-ltr">
+            {marqueeClips.map((clip, i) => {
+              const ytThumbnail = clip.videoUrl ? getYouTubeThumbnail(clip.videoUrl) : null;
+              
+              return (
+                <a 
+                  key={i} 
+                  href={clip.videoUrl || '#'} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-block group cursor-pointer"
+                >
+                  <div className="relative w-36 sm:w-40 md:w-48 lg:w-52 aspect-[9/16] rounded-xl overflow-hidden border border-[#d4af37]/40 shadow-lg bg-black">
+                    <img
+                      src={ytThumbnail || clip.videoThumb}
+                      alt={clip.name}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      onError={(e) => { 
+                        const target = e.currentTarget as HTMLImageElement;
+                        // If YouTube thumbnail fails, try local image
+                        if (ytThumbnail && target.src === ytThumbnail) {
+                          target.src = clip.videoThumb;
+                        }
+                      }}
+                    />
+                    <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/30">
+                      <div className="w-12 h-12 rounded-full bg-[#d4af37] flex items-center justify-center">
+                        <svg className="w-5 h-5 ml-0.5 text-black" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </div>
+                    </div>
+                    <div className="absolute bottom-0 left-0 right-0 p-2 bg-gradient-to-t from-black/90 to-transparent">
+                      <p className="text-white text-xs font-semibold truncate">{clip.name}</p>
+                      <p className="text-[#d4af37] text-[10px] font-bold uppercase truncate">{clip.result}</p>
+                    </div>
+                  </div>
+                </a>
+              );
+            })}
           </div>
-        ))}
+        </div>
       </div>
-    </div>
-  </section>
-));
+    </section>
+  );
+});
 
 Testimonials.displayName = 'Testimonials';
