@@ -56,7 +56,7 @@ export const Hero = ({ onWatchVision }: { onWatchVision: () => void }) => {
       <div className="relative z-10 flex flex-col items-center text-center px-6 max-w-6xl">
 
         {/* ===== BADGE (MOBILE FIXED) ===== */}
-        <div className="mb-10 mt-6 sm:mt-0">
+        <div className="mb-10 ">
           <div
             className="px-8 py-4 rounded-full border border-[#d4af37]/60 bg-white/80 text-[#0e1726]
               dark:bg-black/50 dark:text-white
