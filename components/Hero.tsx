@@ -16,7 +16,7 @@ export const Hero = ({ onWatchVision }: { onWatchVision: () => void }) => {
   }, []);
 
   return (
-    <header className="relative min-h-screen overflow-hidden flex items-center justify-center transition-colors duration-300 text-[#0e1726] dark:text-white">
+    <header className="relative min-h-[100dvh] md:min-h-screen overflow-hidden flex items-center justify-center transition-colors duration-300 text-[#0e1726] dark:text-white pt-[calc(env(safe-area-inset-top)+12px)]">
       {/* ===== BACKGROUND ===== */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-br from-white via-gray-100 to-white dark:from-black dark:via-matteBlack dark:to-black" />
@@ -56,7 +56,7 @@ export const Hero = ({ onWatchVision }: { onWatchVision: () => void }) => {
       <div className="relative z-10 flex flex-col items-center text-center px-6 max-w-6xl">
 
         {/* ===== BADGE (MOBILE FIXED) ===== */}
-        <div className="mb-10 ">
+        <div className="mb-10 gg">
           <div
             className="px-8 py-4 rounded-full border border-[#d4af37]/60 bg-white/80 text-[#0e1726]
               dark:bg-black/50 dark:text-white
