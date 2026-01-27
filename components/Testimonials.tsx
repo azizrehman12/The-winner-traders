@@ -5,8 +5,7 @@ const getYouTubeThumbnail = (url: string) => {
   // Support for youtube.com/watch?v=, youtu.be/, and youtube.com/shorts/
   const videoId = url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([^&\s?]+)/)?.[1];
   if (videoId) {
-    // Try maxresdefault first, then hqdefault as fallback
-    return `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+    return `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`;
   }
   return null;
 };
@@ -17,6 +16,10 @@ export const Testimonials = forwardRef<HTMLDivElement>((props, ref) => {
   // Duplicate for seamless marquee
   const marqueeClips = [...clips10, ...clips10];
 
+  console.log('SUCCESS_CLIPS:', SUCCESS_CLIPS);
+  console.log('clips10:', clips10);
+  console.log('marqueeClips:', marqueeClips);
+
   return (
     <section ref={ref} className="py-24 px-6 bg-slate-100 dark:bg-[#0a0a0a] transition-colors duration-500">
       <div className="max-w-7xl mx-auto">
@@ -26,7 +29,8 @@ export const Testimonials = forwardRef<HTMLDivElement>((props, ref) => {
           <div className="flex gap-6 whitespace-nowrap animate-marquee-ltr">
             {marqueeClips.map((clip, i) => {
               const ytThumbnail = clip.videoUrl ? getYouTubeThumbnail(clip.videoUrl) : null;
-              
+              console.log(`Clip ${i}:`, clip.videoThumb, ytThumbnail);
+
               return (
                 <a 
                   key={i} 

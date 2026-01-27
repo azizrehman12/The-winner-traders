@@ -24,9 +24,9 @@ export interface Review {
 
 export interface SuccessClip {
   videoThumb: string;
-  videoUrl?: string;
-  name: string;
-  result: string;
+  videoUrl: string;
+  name?: string;
+  result?: string;
 }
 
 export interface SocialLink {

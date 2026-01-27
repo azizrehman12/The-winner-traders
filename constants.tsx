@@ -58,16 +58,16 @@ export const CORE_MODULES = [
 ];
 
 export const SUCCESS_CLIPS: SuccessClip[] = [
-  { videoThumb: '/clip1.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'James R.', result: 'Funded $100K' },
-  { videoThumb: '/clip2.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Sarah L.', result: 'Quit 9-5' },
-  { videoThumb: '/clip3.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Michael K.', result: 'Consistent 5%' },
-  { videoThumb: '/clip4.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Elena V.', result: 'Mastered Psychology' },
-  { videoThumb: '/clip5.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'John D.', result: 'Trading Full Time' },
-  { videoThumb: '/clip6.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'Lisa M.', result: 'Scaled Account' },
-  { videoThumb: '/clip7.png', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl', name: 'David P.', result: 'Risk Management' },
-  { videoThumb: '/clip8.png', videoUrl: 'https://www.youtube.com/watch?v=VIDEO_ID_8', name: 'Emma S.', result: 'Consistent Wins' },
-  { videoThumb: '/clip9.png', videoUrl: 'https://www.youtube.com/watch?v=VIDEO_ID_9', name: 'Alex T.', result: 'Funded Account' },
-  { videoThumb: '/clip10.png', videoUrl: 'https://www.youtube.com/watch?v=VIDEO_ID_10', name: 'Rachel G.', result: 'Trading Edge' },
+  { videoThumb: 'https://img.youtube.com/vi/qrcWwLPNfJc/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/qrcWwLPNfJc?si=Qu66R2mvbpkeFZMl' },
+  { videoThumb: 'https://img.youtube.com/vi/3BN3SAreiyA/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/3BN3SAreiyA?feature=shared'},
+  { videoThumb: 'https://img.youtube.com/vi/--g6Crahp64/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/--g6Crahp64?si=XE4ZJ9WdM37YicRb' },
+  { videoThumb: 'https://img.youtube.com/vi/s7I4YOyRZ0s/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/s7I4YOyRZ0s?si=rUs25au9MQgVxLPR' },
+  { videoThumb: 'https://img.youtube.com/vi/li-sE--xYt0/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/li-sE--xYt0?si=Vd1imzQooeiTSCqA', },
+  { videoThumb: 'https://img.youtube.com/vi/zNDxDACssOY/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/zNDxDACssOY?si=qotO1l_y7JVq3XNc', },
+  { videoThumb: 'https://img.youtube.com/vi/K2s9HS9Tcj4/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/K2s9HS9Tcj4?si=_QyFPsQ--b-KrvDY',},
+  { videoThumb: 'https://img.youtube.com/vi/9UczRW9qeQE/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/9UczRW9qeQE?si=wmDBTuIfxjrk4faZ',  },
+  { videoThumb: 'https://img.youtube.com/vi/oZozVx180zU/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/oZozVx180zU?si=eTajw3UlyrMG03XH',  },
+  { videoThumb: 'https://img.youtube.com/vi/P1AePa6Mb4Q/maxresdefault.jpg', videoUrl: 'https://youtube.com/shorts/P1AePa6Mb4Q?si=TE3tJw504vEtzRQr',  },
 ];
 
 export const REVIEWS: Review[] = [
